@@ -1,0 +1,31 @@
+date,time,place,category,item,quantity,amount,payment_mode
+2026-11-01,6,Local Market,Vegetable,"Potato,carrot",2,100,cash
+2026-11-02,5,Kirana Store,Grocery,Rice,3,250,Upi
+2026-11-03,2,Dairy,"Milk,Curd","Milk,Curd",,100,upi
+2026-11-04,4,Kirana Store,Grocery,"grain, Dal",5,500,cash
+2026-11-05,8,Local Market,Vegetable,Tomato,1,50,cash
+2026-11-06,3,Local Market,Vegetable,Coriander,0.5,20,upi
+2026-11-07,1,Dairy,"Milk,Curd","Milk,Curd",,150,upi
+2026-11-08,5,Kirana Store,Grocery,Wheat,10,600,cash
+2026-11-09,3,Dairy,"Milk,Curd","Milk,Curd",,200,cash
+2026-11-10,7,Essential,HouseHold,soap detergent,5,450,upi
+2026-11-11,6,Local Market,Vegetable,cauliflower,1,50,cash
+2026-11-12,5,Dairy,"Milk,Curd","Milk,Curd",,150,cash
+2026-11-13,4,Local Market,Vegetable,Lady finger,1.5,70,upi
+2026-11-14,9,Dairy,"Milk,Curd","Milk,Curd",,350,upi
+2026-11-15,8,Essential,HouseHold,washing Liquid,,300,cash
+2026-11-16,6,Local Market,Vegetable,"Onion,Potato",5,320,upi
+2026-11-17,7,Essential,HouseHold,soap,,60,upi
+2026-11-18,8,Local Market,Vegetable,Chilli,1,150,cash
+2026-11-19,5,Dairy,"Milk,Curd","Milk,Curd",,250,upi
+2026-11-20,4,Essential,HouseHold,detergent,2,200,cash
+2026-11-21,6,Local Market,Vegetable,"coriander,Mint leave",1,150,upi
+2026-11-22,7,Essential,HouseHold,toothpaste,,200,upi
+2026-11-23,7,Dairy,"Milk,Curd","Milk,Curd",,130,cash
+2026-11-24,3,Essential,HouseHold,oil,,300,upi
+2026-11-25,8,Local Market,Vegetable,Potato,4,200,cash
+2026-11-26,4,Dairy,"Milk,Curd","Milk,Curd",,150,upi
+2026-11-27,9,Essential,HouseHold,washing liquid,,500,cash
+2026-11-28,5,Local Market,Vegetable,Tomato,4,200,cash
+2026-11-29,6,Essential,HouseHold,detergent,2,200,upi
+2026-11-30,7,Dairy,"Milk,Curd","Milk,Curd",,150,cash
